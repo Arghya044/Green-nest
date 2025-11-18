@@ -1,0 +1,98 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light. Perfect for beginners and busy plant parents.",
+    "image": "https://www.houseplant.co.uk/cdn/shop/files/Dracaena_Sansevieria_Trifasciata_Snake_Plant_Tropical_Indoor_Exotic_Variegated_Easy_Houseplant.jpg?v=1737984812&width=533",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Monstera Deliciosa",
+    "category": "Statement Plant",
+    "price": 45,
+    "rating": 4.9,
+    "availableStock": 5,
+    "careLevel": "Medium",
+    "description": "A stunning tropical plant with distinctive split leaves. Adds a dramatic touch to any space.",
+    "image": "https://florastore.com/cdn/shop/files/1711701_Atmosphere_04_SQ_MJ.jpg?v=1755163489&width=1080",
+    "providerName": "Tropical Paradise"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Statement Plant",
+    "price": 65,
+    "rating": 4.7,
+    "availableStock": 3,
+    "careLevel": "Medium",
+    "description": "A popular houseplant with large, glossy leaves. Perfect for creating a focal point in your living room.",
+    "image": "https://d3gkbidvk2xej.cloudfront.net/images/products/feda972b-ba57-4627-b47f-745e49d7989c/s/fiddle-leaf-fig-tree-xxl.jpeg",
+    "providerName": "Leafy Dreams"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Pothos Golden",
+    "category": "Trailing Plant",
+    "price": 12,
+    "rating": 4.6,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "A versatile trailing plant with heart-shaped leaves. Great for hanging baskets or climbing trellises.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg3D1fI0V95jUof56RLMaRrm4iQaydHhyZAA&s",
+    "providerName": "Green Thumb Co"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Rubber Plant",
+    "category": "Air Purifier",
+    "price": 28,
+    "rating": 4.5,
+    "availableStock": 8,
+    "careLevel": "Easy",
+    "description": "A low-maintenance plant with glossy, dark green leaves. Excellent for improving indoor air quality.",
+    "image": "https://masonhome.in/cdn/shop/files/293.png?v=1749103339&width=1500",
+    "providerName": "Eco Living"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Peace Lily",
+    "category": "Flowering Plant",
+    "price": 22,
+    "rating": 4.7,
+    "availableStock": 12,
+    "careLevel": "Easy",
+    "description": "A beautiful flowering plant that blooms white flowers. Known for its air-purifying properties.",
+    "image": "https://img.drz.lazcdn.com/static/bd/p/4c1f7d348834d1746ad94e4f5957f9d8.jpg_720x720q80.jpg",
+    "providerName": "Bloom & Grow"
+  },
+  {
+    "plantId": 7,
+    "plantName": "ZZ Plant",
+    "category": "Low Maintenance",
+    "price": 25,
+    "rating": 4.8,
+    "availableStock": 7,
+    "careLevel": "Easy",
+    "description": "An extremely low-maintenance plant with glossy, dark green leaves. Perfect for forgetful plant parents.",
+    "image": "https://images.unsplash.com/photo-1545241047-6083a3684587?w=400&h=400&fit=crop",
+    "providerName": "Minimalist Green"
+  },
+  {
+    "plantId": 8,
+    "plantName": "Aloe Vera",
+    "category": "Succulent",
+    "price": 15,
+    "rating": 4.4,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "A healing succulent with medicinal properties. Easy to care for and great for beginners.",
+    "image": "https://www.niehs.nih.gov/sites/default/files/health/assets/images/aloe_leaf.jpg",
+    "providerName": "Healing Gardens"
+  }
+]
